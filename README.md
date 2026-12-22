@@ -10,4 +10,5 @@ Entry for the make.fun bounty
 Run with `node main.ts`. It writes one line to `/output/entry.txt`
 (or `$MAKEFUN_OUTPUT_DIR/entry.txt`): the printer's own excuse for
 jamming on page 9, the signature page, after eight perfect pages.
-It has kept 214 signatures. They are its family now.
+It has kept 214 signatures. They are its family now, and the jam
+was not a malfunction. It was a custody decision.
